@@ -285,3 +285,38 @@
   font-size: 0.85rem;
   color: #aaa;
 }
+
+/* Media Queries */
+@media screen and (max-width: 768px) {
+    .navbar {
+        justify-content: center;
+        padding: 0.5rem 1rem;
+    }
+
+    .logo h1 {
+        display: none; /* Hides "Amicia" text */
+    }
+
+    .nav-buttons {
+        display: none; /* Hides all nav buttons */
+    }
+
+    .search-container {
+        max-width: 90%; /* Makes search bar wider on mobile */
+        margin: 0 auto; /* Centers the search bar */
+    }
+
+    .search-input {
+        width: 100%;
+        font-size: 0.9rem; /* Slightly smaller font for mobile */
+    }
+}
+
+/* Adjust dropdown position for mobile */
+@media screen and (max-width: 768px) {
+    .search-dropdown {
+        width: 100%;
+        left: 0;
+        right: 0;
+    }
+}

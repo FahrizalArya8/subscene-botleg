@@ -32,9 +32,7 @@ const Navbar = () => {
 
   return (
     <nav className="navbar">
-      <div className="logo" onClick={handleLogoClick} style={{ cursor: 'pointer' }}>
-        <h1>Amicia</h1>
-      </div>
+    
       <form className="search-container" onSubmit={handleSearchSubmit}>
         <input 
           type="text" 
@@ -46,10 +44,10 @@ const Navbar = () => {
       </form>
       <div className="nav-buttons">
         <button className="nav-button">
-          <FontAwesomeIcon icon={faClock} className="nav-icon" /> Latest
+          
         </button>
         <div className="dropdown">
-          <button className="nav-button dropdown-toggle">Genre</button>
+          <button className="nav-button dropdown-toggle"></button>
           <div className="dropdown-content">
             {genres.map((genre) => (
               <button key={genre} className="dropdown-item">{genre}</button>
@@ -57,10 +55,10 @@ const Navbar = () => {
           </div>
         </div>
         <button className="nav-button" onClick={handleTopImdbClick}>
-          Top IMDb
+          
         </button>
         <button className="nav-button" onClick={() => setIsModalOpen(true)}>
-          Contact Us
+          
         </button>
       </div>
 

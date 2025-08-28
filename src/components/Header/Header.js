@@ -26,7 +26,7 @@ const Header = () => {
       <header className="header">
         <div className="header-content">
           <h1></h1>
-          <h2 className="subtitle">Temukan Subtitle terbaik untuk Film dan Series favoritmu.</h2>
+          <h2 className="subtitle">AmiciA Subtitles </h2>
           <ul className="features-list">
             <li>Easily find and download subtitles for your favorite movies and series.</li>
             <li>Compatible with multiple movie versions.</li>
@@ -50,7 +50,7 @@ const Header = () => {
       <MovieGrid />
       <div className="banner-container">
         <img 
-          src="https://cdn.discordapp.com/attachments/1397420970767024168/1403292192671272960/1754639327-picsaygh.jpg?ex=68970532&is=6895b3b2&hm=8b5fb21e6c683adda9ee5bba464ae78971af7e22a11f284e435fc3e215752a97&"
+          src="https://ik.imagekit.io/jippo/1754639327-picsaygh.jpg?updatedAt=1754900134044"
           alt="Banner" 
           className="banner-image" 
         />
